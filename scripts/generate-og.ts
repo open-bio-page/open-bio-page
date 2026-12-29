@@ -25,13 +25,13 @@ const MONO_DIR = join(ROOT, 'node_modules/@fontsource/jetbrains-mono/files')
 const FONTS: SatoriOptions['fonts'] = [
   ...([400, 600, 700] as const).map((weight) => ({
     name: 'Inter',
-    data: readFileSync(join(INTER_DIR, `inter-latin-${weight}-normal.woff`)),
+    data: readFileSync(join(INTER_DIR, `inter-latin-${weight}-normal.woff2`)),
     weight,
     style: 'normal' as const,
   })),
   {
     name: 'JetBrains Mono',
-    data: readFileSync(join(MONO_DIR, 'jetbrains-mono-latin-400-normal.woff')),
+    data: readFileSync(join(MONO_DIR, 'jetbrains-mono-latin-400-normal.woff2')),
     weight: 400,
     style: 'normal' as const,
   },
